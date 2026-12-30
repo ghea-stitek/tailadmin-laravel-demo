@@ -18,7 +18,7 @@ Proyek ini dikembangkan dan diuji menggunakan Laragon dengan spesifikasi berikut
 
 ## Langkah Instalasi
 
-Proses isntalasi dilakukan melalui terminal/cmd.
+Proses instalasi dilakukan melalui terminal/cmd.
  
 
 1. **Clone repository** ke dalam folder `www` Laragon:
