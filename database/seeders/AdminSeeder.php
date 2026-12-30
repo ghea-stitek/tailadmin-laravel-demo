@@ -14,14 +14,11 @@ class AdminSeeder extends Seeder
      */
     public function run(): void
     {
-        $email = env('ADMIN_EMAIL', 'admin@example.com');
-        $password = env('ADMIN_PASSWORD', '12345678');
-
         User::query()->firstOrCreate(
             ['email' => $email],
             [
-                'name' => env('ADMIN_NAME', 'Admin'),
-                'password' => Hash::make($password),
+                'name' => 'admin',
+                'password' => Hash::make('12345678'),
                 'email_verified_at' => now(),
             ]
         );
