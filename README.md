@@ -49,7 +49,7 @@ Proses instalasi dilakukan melalui terminal/cmd.
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
    DB_PORT=3306
-   DB_DATABASE=db_barang
+   DB_DATABASE=db_inventori
    DB_USERNAME=root
    DB_PASSWORD=
    
@@ -62,7 +62,7 @@ Proses instalasi dilakukan melalui terminal/cmd.
    
    ```
 
-5. **Buat database & jalankan migrasi + seeder**: Buat database kosong di MySQL Laragon (via HeidiSQL / phpMyAdmin) dengan nama databse **db_barang** atau sesuai nilai `DB_DATABASE` di `.env`, lalu jalankan:
+5. **Buat database & jalankan migrasi + seeder**: Buat database kosong di MySQL Laragon (via HeidiSQL / phpMyAdmin) dengan nama databse **db_inventori** atau sesuai nilai `DB_DATABASE` di `.env`, lalu jalankan:
 
    ```
    php artisan migrate --seed
