@@ -86,7 +86,7 @@ Proses instalasi dilakukan melalui terminal/cmd.
    ```
 
    ```
-   npm run build
+   npm run dev
    ```
 
 ## Login Awal
