@@ -1,6 +1,6 @@
-# APLIKASI SISTEM INVENTORY BARANG SEDERHANA BERBASIS LARAVEL
+# APLIKASI SISTEM INVENTORY BARANG SEDERHANA BERBASIS TAILADMIN LARAVEL 
 
-Aplikasi manajemen inventaris berbasis Laravel dengan autentikasi Laravel Fortify, tampilan Tailwind CSS + Alpine.js. Terdapat 2 Modul pada aplikasi ini User Accounts dan Data Barang. Anda bisa mengembangkan modul-modul lainnya mengggunakan modul yang sudah ada.
+Aplikasi manajemen inventaris barang sederhana berbasis Laravel dengan mengunakan TAILADMIN dan autentikasi Laravel Fortify, tampilan Tailwind CSS + Alpine.js. Terdapat 2 Modul pada aplikasi ini User Accounts dan Data Barang. Anda bisa mengembangkan modul-modul lainnya mengggunakan modul yang sudah ada.
 
 ## PASTIKAN HAL DI BAWAH INI MINIMAL TERPENUHI
 
