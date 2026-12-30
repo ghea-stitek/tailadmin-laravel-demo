@@ -2,7 +2,7 @@
 
 Aplikasi manajemen inventaris berbasis Laravel dengan autentikasi Laravel Fortify, tampilan Tailwind CSS + Alpine.js. Terdapat 2 Modul pada aplikasi ini User Accounts dan Data Barang. Anda bisa mengembangkan modul-modul lainnya mengggunakan modul yang sudah ada.
 
-## PASTIKAN HAL DI BAWAH INI TERPENUHI:
+## PASTIKAN HAL DI BAWAH INI MINIMAL TERPENUHI
 
 Proyek ini dikembangkan dan diuji menggunakan Laragon dengan spesifikasi berikut:
 
