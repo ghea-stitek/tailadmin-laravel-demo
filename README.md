@@ -26,7 +26,7 @@ Proses isntalasi dilakukan melalui terminal/cmd.
    ```
    cd C:\laragon\www
    git clone https://github.com/ghea-stitek/tailadmin-laravel-demo
-   cd nama-repository
+   cd tailadmin-laravel-demo
    
    ```
 
