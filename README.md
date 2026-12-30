@@ -97,6 +97,24 @@ Akses aplikasi melalui browser, kemudian tuliskan url **http://localhost:8000**.
 
 * **Password**: `12345678`
 
+
+## CARA MENGHAPUS FITUR REGISTER
+
+Buka file config/fortify.php. kemudian beri komentar atau hapus Features::registration() dari array features.
+ ```
+'features' => [
+    // Features::registration(), <-- beri komentar atau hapus ini
+    Features::resetPasswords(),
+    // Features::emailVerification(),
+    Features::updateProfileInformation(),
+    Features::updatePasswords(),
+    Features::twoFactorAuthentication([
+        'confirm' => true,
+        'confirmPassword' => true,
+    ]),
+],
+```
+
 ## Catatan Troubleshooting
 
 * **Error `Malformed @forelse` atau view/route tidak ter-update**:
